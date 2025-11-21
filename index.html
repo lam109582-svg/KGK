@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUGAR Website</title>
+
+  <!-- CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <nav class="navbar navbar-expand-lg navbar-light py-3" style="background: linear-gradient(90deg, #00a6ff, #32c2ff);">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="#">ehya<span class="text-white-50">•</span></a>
+
+      <button class="navbar-toggler text-white border-0" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item mx-2"><a class="nav-link text-white fw-semibold active" href="#">Home</a></li>
+
+          <li class="nav-item dropdown mx-2">
+            <a class="nav-link dropdown-toggle text-white fw-semibold" href="#" id="landingDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">Landings</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Landing 1</a></li>
+              <li><a class="dropdown-item" href="#">Landing 2</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown mx-2">
+            <a class="nav-link dropdown-toggle text-white fw-semibold" href="#" id="pagesDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">About</a></li>
+              <li><a class="dropdown-item" href="#">Contact</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item mx-2"><a class="nav-link text-white fw-semibold" href="#">Docs</a></li>
+          <li class="nav-item mx-2"><a class="nav-link text-white fw-semibold" href="#">Help</a></li>
+
+          <li class="nav-item ms-3">
+            <a class="btn btn-primary text-white px-4 fw-semibold"
+              style="background: #0070c9; border: none; border-radius: 8px;" href="#">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero text-white py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="display-4 fw-bold mb-3">We help you <br> grow your business <br> faster</h1>
+          <p class="lead mb-4">
+            Ehya is the Instagram analytics platform teams use to stay focused on the goals,
+            track engagement for report your business.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#" class="btn btn-light btn-lg text-primary fw-semibold px-4">See how it works</a>
+            <a href="#" class="btn btn-outline-light btn-lg px-4">Get a free demo <span class="ms-1">&rarr;</span></a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center mt-4 mt-lg-0">
+          <img src="Group 7 1.png" alt="underline" class="img-fluid"
+            style="max-width: 220px; margin-top: -40px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="partners py-4">
+    <div class="container">
+      <div class="row justify-content-center align-items-center g-3">
+        <div class="col-auto"><img src="https://via.placeholder.com/120x32?text=slack" alt="Slack" class="partner-logo"></div>
+        <div class="col-auto"><img src="https://via.placeholder.com/120x32?text=NETFLIX" alt="Netflix" class="partner-logo"></div>
+        <div class="col-auto"><img src="https://via.placeholder.com/120x32?text=Google" alt="Google" class="partner-logo"></div>
+        <div class="col-auto"><img src="https://via.placeholder.com/120x32?text=airbnb" alt="Airbnb" class="partner-logo"></div>
+        <div class="col-auto"><img src="https://via.placeholder.com/120x32?text=UBER" alt="Uber" class="partner-logo"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+<section class="feature-section py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 text-center position-relative mb-5 mb-lg-0 phone-mockup-area">
+                <img src="./iphone-12-pro--silver 1.jpg" alt="Phone Mockup 1"
+                    class="img-fluid phone phone-1 shadow-lg rounded-3">
+                
+                <img src="./iphone-12-pro--silver 2.jpg" alt="Phone Mockup 2"
+                    class="img-fluid phone phone-2 shadow-lg rounded-3">
+                
+                </div>
+
+            <div class="col-lg-6 text-lg-start text-center content-area">
+                <h2 class="fw-bold text-primary mb-3 display-5">Measure Impressions<br>and Reach Post</h2>
+                <p class="text-muted mb-4 lead">
+                    Graphs displaying your performance for metrics like follower evolution,
+                    average engagement rate per post, and reach and impressions to give you the insights.
+                </p>
+                <a href="#" class="text-decoration-none fw-semibold text-info d-inline-flex align-items-center">
+                    Learn about graphs 
+                    <span class="ms-1">&rarr;</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+  <!-- SCHEDULE -->
+  <section class="schedule-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h2 class="fw-bold text-primary mb-3">Schedule Your Post<br>Whenever You Want</h2>
+          <p class="text-muted mb-4">
+            Publish your content automatically to ensure that your content reaches the right people. Built-in features such as
+          </p>
+          <ul class="list-unstyled text-muted mb-4">
+            <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>Best Time to Post</li>
+            <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>Geolocation</li>
+            <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>User Tag</li>
+            <li><i class="bi bi-check-circle text-primary me-2"></i>Others benefit</li>
+          </ul>
+          <a href="#" class="text-decoration-none fw-semibold learn-link">Learn about scheduled post →</a>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="./Device - Macbook Pro.jpg"
+            alt="Schedule laptop" class="img-fluid laptop-img shadow-lg rounded">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HASHTAG SECTION -->
+  <section class="hashtag-section py-5 text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-3 text-primary">Track any hashtag(s) Performance</h2>
+      <p class="text-muted mb-5">
+        Don’t waste time on search manual tasks. Let Automation do it for you.<br>
+        Simplify workflows, reduce errors, and save time.
+      </p>
+
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card feature-card h-100 border-0 shadow-sm">
+            <div class="card-body">
+            
+              <div class="icon-box bg-danger bg-opacity-25 text-danger mb-3 ">
+               <img src="./feather_activity.jpg" alt="icon" class="icon-img">
+              </div>
+              <h5 class="fw-bold">Hashtag Growth</h5>
+              <p class="text-muted small">Follow a hashtag growth total posts, videos and images.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card feature-card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-box bg-primary bg-opacity-25 text-primary mb-3 ">
+              <img src="./feather_command.jpg" alt="icon" class="icon-img">
+              </div>
+              <h5 class="fw-bold">Influencers by Hashtag</h5>
+              <p class="text-muted small">Identify the most influential people posting with your hashtag.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card feature-card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-box bg-warning bg-opacity-25 text-warning mb-3 ">
+                <img src="./feather_trending-up.jpg" alt="icon" class="icon-img">
+              </div>
+              <h5 class="fw-bold">Most Influential Post</h5>
+              <p class="text-muted small">See the most influential posts on hashtag you are following on.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card feature-card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <div class="icon-box bg-success bg-opacity-25 text-success mb-3 ">
+                <img src="./feather_navigation.jpg" alt="icon" class="icon-img">
+              </div>
+              <h5 class="fw-bold">Hashtag Location</h5>
+              <p class="text-muted small">Visualize where people are posting using your hashtag made.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- BỌC CARD LẠI -->
+<div class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h2 class="fw-bold text-primary" style="font-size: 36px;">
+                Powering the growth of<br>100+ business & retailers<br>in Indonesia.
+            </h2>
+
+            <p class="text-muted mt-3">
+                From single store, startups, to large multi-store brands.
+            </p>
+        </div>
+        <div class="col-lg-6">
+            <div class="testimonial-wrapper">
+                <div class="right">
+                    <div id="testimonial-box" class="testimonial-box">
+                        <div class="quote-mark">“</div>
+                        <div class="stars">★★★★★</div>
+
+                        <p id="testimonial-text" class="fst-italic text-muted">
+                            "With Ehya, we're able to easily track our performance in full detail.
+                            It's become an essential tool for us to grow and engage with our audience."
+                        </p>
+
+                        <p id="review-text" class="review"></p>
+
+                        <div class="info d-flex align-items-center mt-3">
+                            <img id="avatar" class="avatar me-3">
+                            <div>
+                                <h4 id="name" class="name"></h4>
+                                <p id="job" class="job"></p>
+                            </div>
+                        </div>
+                        <div class="navigation">
+                            <button id="prevBtn" class="btn-nav">❮</button>
+                            <div id="dots" class="dots"></div>
+                            <button id="nextBtn" class="btn-nav">❯</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+     
+
+
+  <!-- CTA -->
+ <div class="promo-banner">
+    <div class="promo-left">
+        <h2>Grow your brand<br>presence on social<br>media 😍</h2>
+
+        <p class="subtitle">Join with more 1200+ happy customers</p>
+
+        <div class="avatars">
+            <img src="https://i.pravatar.cc/40?img=1">
+            <img src="https://i.pravatar.cc/40?img=2">
+            <img src="https://i.pravatar.cc/40?img=3">
+            <img src="https://i.pravatar.cc/40?img=4">
+            <img src="https://i.pravatar.cc/40?img=5">
+            <span class="others">and others</span>
+        </div>
+    </div>
+
+    <div class="promo-right">
+        <button class="try-btn">Get your trial now</button>
+    </div>
+</div>
+
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-md-3 mb-4">
+          <h4 class="footer-logo">ehya<span class="dot">.</span></h4>
+          <p class="footer-desc">Build a modern and creative website with crealand</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-google"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6 class="footer-title">Product</h6>
+          <ul class="footer-links">
+            <li><a href="#">Landingpage</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Referral Program</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6 class="footer-title">Services</h6>
+          <ul class="footer-links">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Design</a></li>
+            <li><a href="#">Themes</a></li>
+            <li><a href="#">Illustrations</a></li>
+            <li><a href="#">UI Kit</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6 class="footer-title">Company</h6>
+          <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6 class="footer-title">More</h6>
+          <ul class="footer-links">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">License</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center mt-4">
+        <div class="heart mb-3">
+          <div class="circle"><i class="fas fa-heart"></i></div>
+        </div>
+        <p class="text-white-50 mb-0">Copyright © 2021. Crafted with love.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
